@@ -1,0 +1,40 @@
+2026-04-21T06:51:46 [INFO] ============================================================
+2026-04-21T06:51:46 [INFO] Job started
+2026-04-21T06:51:46 [INFO] Input:   data.csv
+2026-04-21T06:51:46 [INFO] Config:  config.yaml
+2026-04-21T06:51:46 [INFO] Output:  metrics.json
+2026-04-21T06:51:46 [INFO] LogFile: run.log
+2026-04-21T06:51:46 [INFO] ============================================================
+2026-04-21T06:51:46 [INFO] Step 1/4 â€” Loading config
+2026-04-21T06:51:46 [INFO] Config loaded â€” seed=42, window=5, version=v1
+2026-04-21T06:51:46 [INFO] Random seed set to 42
+2026-04-21T06:51:46 [INFO] Step 2/4 â€” Loading dataset
+2026-04-21T06:51:46 [INFO] Dataset loaded â€” 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-04-21T06:51:46 [INFO] Step 3/4 â€” Computing rolling mean
+2026-04-21T06:51:46 [INFO] Rolling mean computed â€” window=5, valid rows=9996, NaN rows=4
+2026-04-21T06:51:46 [INFO] Step 4/4 â€” Generating binary signal
+2026-04-21T06:51:46 [INFO] Signal generated â€” valid signal rows=9996
+2026-04-21T06:51:46 [INFO] Metrics written to metrics.json
+2026-04-21T06:51:46 [INFO] Metrics summary â€” rows_processed=9996, signal_rate=0.4973, latency_ms=20ms
+2026-04-21T06:51:46 [INFO] Job completed successfully
+2026-04-21T06:51:46 [INFO] ============================================================
+2026-04-21T12:58:02 [INFO] ============================================================
+2026-04-21T12:58:02 [INFO] Job started
+2026-04-21T12:58:02 [INFO] Input:   data.csv
+2026-04-21T12:58:02 [INFO] Config:  config.yaml
+2026-04-21T12:58:02 [INFO] Output:  metrics.json
+2026-04-21T12:58:02 [INFO] LogFile: run.log
+2026-04-21T12:58:02 [INFO] ============================================================
+2026-04-21T12:58:02 [INFO] Step 1/4 — Loading config
+2026-04-21T12:58:02 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-04-21T12:58:02 [INFO] Random seed set to 42
+2026-04-21T12:58:02 [INFO] Step 2/4 — Loading dataset
+2026-04-21T12:58:02 [INFO] Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-04-21T12:58:02 [INFO] Step 3/4 — Computing rolling mean
+2026-04-21T12:58:02 [INFO] Rolling mean computed — window=5, valid rows=9996, NaN rows=4
+2026-04-21T12:58:02 [INFO] Step 4/4 — Generating binary signal
+2026-04-21T12:58:02 [INFO] Signal generated — valid signal rows=9996
+2026-04-21T12:58:02 [INFO] Metrics written to metrics.json
+2026-04-21T12:58:02 [INFO] Metrics summary — rows_processed=9996, signal_rate=0.4973, latency_ms=233ms
+2026-04-21T12:58:02 [INFO] Job completed successfully
+2026-04-21T12:58:02 [INFO] ============================================================
